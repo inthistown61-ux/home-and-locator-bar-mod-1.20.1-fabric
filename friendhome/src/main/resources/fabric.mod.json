@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "friendhome",
+  "version": "1.0.0",
+  "name": "Friend Home",
+  "description": "Homes (menu), /back, /tpa and a player locator bar.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.friendhome.FriendHome"],
+    "client": ["com.friendhome.FriendHomeClient"]
+  },
+  "depends": { "fabricloader": ">=0.15.0", "minecraft": "1.20.1", "java": ">=17", "fabric-api": "*" }
+}
